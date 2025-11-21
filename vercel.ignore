@@ -1,0 +1,7 @@
+# Duplicate ignore file if vercel.ignore requested
+# Prefer using .vercelignore; this exists only per user request.
+node_modules/
+vendor/
+.env
+storage/
+.git/
